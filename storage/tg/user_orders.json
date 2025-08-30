@@ -1,0 +1,22 @@
+{
+    "user_orders": {
+        "Twbhsv": {
+            "BUMME9X4": {
+                "phone": "2348037832105",
+                "item_id": 186169615,
+                "order_id": "BUMME9X4",
+                "timestamp": 1756576299
+            },
+            "D2HD8Z27": {
+                "phone": "19517615134",
+                "item_id": 186426617,
+                "order_id": "D2HD8Z27",
+                "timestamp": 1756591587
+            }
+        }
+    },
+    "phone_users": {
+        "2348037832105": "Twbhsv",
+        "19517615134": "Twbhsv"
+    }
+}
